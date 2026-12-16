@@ -24,3 +24,4 @@ image*.png
 #to do projektu
 *PROJEKT*
 *.agents*
+graphify-out/
